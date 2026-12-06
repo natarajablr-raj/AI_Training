@@ -1,0 +1,10 @@
+Zero-Shot Classification
+https://colab.research.google.com/drive/15SHHEiHCt3uDBFk7riTo6yY8dJu8dDo6#scrollTo=06082985
+
+https://colab.research.google.com/drive/1tF3WZuJVskvSy9UKrPNPCP3-wnOd0YPq?usp=sharing#scrollTo=ZpLmpwTV7Nv5
+
+Hugginface odels
+https://huggingface.co/models?pipeline_tag=text-generation&num_parameters=min:0,max:24B&apps=llama.cpp&sort=trending
+
+Pipeline
+https://huggingface.co/docs/transformers/en/main_classes/pipelines
