@@ -1,4 +1,7 @@
 Greak4Kreak Training from AshishJangra27
+
+https://github.com/AshishJangra27/generative-ai-gfg/tree/219335a94add0684fdbbfad06dac4e78a730e9ae/ai_eng_2
+
 GenAI – GFG Classes & Projects
 Classes
 Day	Topic	Description	Resources
